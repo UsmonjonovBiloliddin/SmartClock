@@ -16,7 +16,6 @@ import {
   XCircle,
   PauseCircle,
   Clock,
-  AlertCircle,
 } from "lucide-react";
 
 export default function Home() {
@@ -89,7 +88,6 @@ export default function Home() {
 
   // Statistik ma'lumotlar - 5 ta asosiy
   const dashboardStats = useMemo(() => {
-    const now = new Date();
     
     // Umumiy sinovlar
     const totalTrials = trials.length;

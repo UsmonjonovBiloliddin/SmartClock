@@ -7,8 +7,6 @@ import {
   Trash2,
   User,
   Clock,
-  MessageSquare,
-  AlertCircle,
 } from "lucide-react";
 import type { Trial } from "../../Types/trial";
 

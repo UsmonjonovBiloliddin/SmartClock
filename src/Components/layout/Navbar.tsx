@@ -1,4 +1,5 @@
-import { Bell, Search, User, Sun, Moon, X, Clock, AlertCircle, CheckCircle, Calendar } from "lucide-react";
+import { Bell, User, Sun, Moon, X, Clock, CheckCircle, Calendar, AlertCircle } from "lucide-react";
+
 import { useState, useEffect } from "react";
 import { differenceInDays, parseISO, format } from "date-fns";
 import { useTrialStore } from "../../store/trial.store";

@@ -4,9 +4,9 @@ export interface Trial {
   id: string;
   firstName: string;
   lastName: string;
-  telegram: string;
-  description: string;
-  startDate: string; // YYYY-MM-DD
-  totalDays: number;
   status: TrialStatus;
+  startDate: string; // ISO string
+  totalDays: number;
+  telegram?: string;
+  description?: string;
 }

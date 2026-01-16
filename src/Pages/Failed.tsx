@@ -5,7 +5,6 @@ import {
   AlertTriangle, 
   AlertCircle, 
   Calendar, 
-  TrendingDown, 
   Clock, 
   ChevronLeft,
   ChevronRight,
@@ -13,8 +12,6 @@ import {
   X,
   BarChart,
   Target,
-  AlertOctagon,
-  Filter
 } from "lucide-react";
 import { useState, useMemo, useEffect } from "react";
 
@@ -32,7 +29,6 @@ interface Trial {
 }
 
 type SortOption = 'date' | 'duration' | 'name';
-type ViewMode = 'grid' | 'list';
 
 interface Stats {
   total: number;
@@ -43,8 +39,8 @@ interface Stats {
 
 export default function Failed() {
   const { trials } = useTrialStore();
-  const [sortBy, setSortBy] = useState<SortOption>('date');
-  const [viewMode, setViewMode] = useState<ViewMode>('grid');
+const [sortBy] = useState<SortOption>('date');
+
   const [currentPage, setCurrentPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState("");
   const cardsPerPage = 8;

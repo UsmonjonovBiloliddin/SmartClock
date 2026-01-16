@@ -43,8 +43,9 @@ interface Stats {
 
 export default function Completed() {
   const { trials } = useTrialStore();
-  const [sortBy, setSortBy] = useState<SortOption>('date');
-  const [viewMode, setViewMode] = useState<ViewMode>('grid');
+ const [sortBy] = useState<SortOption>('date');
+const [viewMode] = useState<ViewMode>('grid');
+
   const [currentPage, setCurrentPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState("");
   const cardsPerPage = 8;

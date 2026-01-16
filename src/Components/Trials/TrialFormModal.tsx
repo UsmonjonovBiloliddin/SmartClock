@@ -3,7 +3,6 @@ import { useTrialStore } from "../../store/trial.store";
 import type { Trial } from "../../Types/trial";
 import {
   X,
-  User,
   Calendar,
   Clock,
   MessageSquare,
