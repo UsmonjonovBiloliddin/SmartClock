@@ -3,6 +3,12 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+
+
+.container{
+  max-width: 1550px;
+  margin: 0 auto;
+}
 @keyframes slide-in {
   0% { transform: translateY(100%); opacity: 0; }
   100% { transform: translateY(0); opacity: 1; }
